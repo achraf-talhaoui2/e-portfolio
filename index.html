@@ -341,9 +341,13 @@ destinations: [{ fr: "Maroc (pays d’origine)", en: "Morocco (home country)" },
 // avec : ton rôle, depuis quand, ce que ça t'apporte. Tu peux ajouter plusieurs blocs { title, text }.
 engagement: [
 
-{ title: { fr: "[Association ou engagement]", en: "[Association or involvement]" },
+{ img: "theatre.svg",
+title: { fr: "Pièce de théâtre « Le Procès King Kong »", en: "Theatre play “Le Procès King Kong”" },
+text: { fr: "Semaine d’intégration, début de 1re année (2025). J’ai assisté à cette pièce de sensibilisation au harcèlement sexiste et sexuel. Elle m’a rappelé l’importance du respect, de l’égalité et de la vigilance de chacun dans la vie étudiante.", en: "Integration week, start of 1st year (2025). I attended this play raising awareness of sexual and gender-based harassment. It reminded me of the importance of respect, equality and everyone’s vigilance in student life." } },
 
-text: { fr: "[À compléter : ton rôle, depuis quand, ce que ça t’apporte]", en: "[To complete: your role, since when, what it brings you]" } }
+{ img: "climat.svg",
+title: { fr: "Fresque du Climat", en: "Climate Fresk" },
+text: { fr: "ENSEEIHT, début de 1re année (2025). J’ai participé à cet atelier collaboratif qui permet de comprendre les causes et les conséquences du changement climatique, puis d’échanger en groupe sur les moyens d’agir.", en: "ENSEEIHT, start of 1st year (2025). I took part in this collaborative workshop on the causes and consequences of climate change, followed by a group discussion on ways to take action." } }
 
 ],
 
@@ -408,7 +412,7 @@ drawProjects();
 $("#tl").innerHTML = P.career.map(c=>`<div class="ev" tabindex="0" role="button"><small>${esc(c.date)} · ${esc(c.org)}, ${esc(c.place)}</small><h4>${esc(L(c.role))}</h4><p>${esc(L(c.desc))}</p></div>`).join("");
 $("#langs").innerHTML = P.languages.map(([n,lv,p])=>`<div class="card"><div class="lv"><span>${esc(L(n))}</span><b>${esc(L(lv))}</b></div><div class="trk"><i data-w="${p}"></i></div></div>`).join("");
 $("#mobTxt").textContent = L(P.mobility); $("#pins").innerHTML = P.destinations.map(d=>`<span class="pin">${esc(L(d))}</span>`).join("");
-$("#eng").innerHTML = P.engagement.map(e=>`<div class="card"><h4>${esc(L(e.title))}</h4><p style="color:var(--mute);margin-top:.6rem">${esc(L(e.text))}</p></div>`).join("");
+$("#eng").innerHTML = P.engagement.map(e=>`<div class="card act">${e.img?`<div class="aimg"><img src="${esc(e.img)}" alt="${esc(L(e.title))}"></div>`:""}<div class="pb"><h4>${esc(L(e.title))}</h4><p style="margin-bottom:0">${esc(L(e.text))}</p></div></div>`).join("");
 $("#acts").innerHTML = P.activities.map(a=>`<div class="card act"><div class="aimg">${a.img?`<img src="${esc(a.img)}" alt="${esc(L(a.title))}" onerror="this.parentNode.textContent='${esc(ini(L(a.title)))}'">`:esc(ini(L(a.title)))}</div><div class="pb"><h4>${esc(L(a.title))}</h4><p style="margin-bottom:0">${esc(L(a.text))}</p></div></div>`).join("");
 $("#links").innerHTML = [[P.email,"mailto:"+P.email],["LinkedIn",P.linkedin],["GitHub",P.github]].map(([t,h])=>`<a class="btn alt" href="${esc(h)}" target="_blank" rel="noopener">${esc(t)}</a>`).join("");
 $("#foot").textContent = `© ${new Date().getFullYear()} ${P.name}. ${u.rights}`;
