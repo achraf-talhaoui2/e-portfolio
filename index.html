@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Achraf Talhaoui — Élève ingénieur Réseaux | ENSEEIHT (Toulouse INP)</title>
-<meta name="description" content="Portfolio d’Achraf Talhaoui, élève ingénieur en sciences du numérique à l’ENSEEIHT (parcours Réseaux) : projets réseau (eBGP, WireGuard, Docker, Containerlab), parcours, mobilité internationale, engagement et activités.">
+<title>Achraf Talhaoui — Élève ingénieur Réseaux et cybersécurité | ENSEEIHT (Toulouse INP)</title>
+<meta name="description" content="Portfolio d’Achraf Talhaoui, élève ingénieur en sciences du numérique à l’ENSEEIHT (parcours Réseaux), futur ingénieur cybersécurité : projet professionnel, projets réseau (eBGP, WireGuard, Docker, Containerlab), parcours, mobilité internationale, engagement et activités.">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="fr_FR">
-<meta property="og:title" content="Achraf Talhaoui — Élève ingénieur Réseaux | ENSEEIHT">
-<meta property="og:description" content="Projets réseau (eBGP, WireGuard, Docker, Containerlab), parcours, mobilité internationale, engagement et activités.">
+<meta property="og:title" content="Achraf Talhaoui — Élève ingénieur Réseaux et cybersécurité | ENSEEIHT">
+<meta property="og:description" content="Projet professionnel en cybersécurité, projets réseau (eBGP, WireGuard, Docker, Containerlab), parcours, mobilité internationale, engagement et activités.">
 <meta property="og:url" content="https://achraf-talhaoui2.github.io/e-portfolio/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -93,6 +93,8 @@ button.chip{cursor:pointer;padding:.3rem .8rem;font-size:.85rem}
 .lv b{font:700 1.6rem "Source Serif 4";color:var(--acc)}
 .pins{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:1rem}
 .pin{padding:.3rem .9rem;border-radius:6px;background:linear-gradient(90deg,var(--acc),var(--acc2));color:#fff;font-weight:500;font-size:.9rem}
+.pdf{display:block;width:100%;aspect-ratio:16/10;margin-top:1.3rem;border:1px solid var(--line);border-radius:14px;background:var(--card)}#pppTxt p{margin-bottom:.8rem}
+@media(max-width:800px){.pdf{display:none}}
 .act{padding:0;overflow:hidden}
 .aimg{height:190px;background:linear-gradient(135deg,var(--warm),var(--acc));overflow:hidden;display:grid;place-items:center;font:700 2.4rem "Source Serif 4";color:#fff}
 .aimg img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
@@ -104,7 +106,7 @@ input,textarea{font:inherit;padding:.75rem;border-radius:8px;border:1px solid va
 footer{padding:2rem 0;border-top:1px solid var(--line);color:var(--mute);font-size:.9rem;text-align:center}
 @media(max-width:800px){.hero-in,.two{grid-template-columns:1fr}.photo{justify-self:start;max-width:220px;order:-1}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
-@media print{nav,#bar,.cta,form,button{display:none!important}section{padding:1.5rem 0;break-inside:avoid}#hero{background:none;color:#000}#tag,.stat span{color:#333}.stat{background:none}}
+@media print{nav,#bar,.cta,.pdf,form,button{display:none!important}section{padding:1.5rem 0;break-inside:avoid}#hero{background:none;color:#000}#tag,.stat span{color:#333}.stat{background:none}}
 </style>
 </head>
 <body>
@@ -135,6 +137,11 @@ footer{padding:2rem 0;border-top:1px solid var(--line);color:var(--mute);font-si
 <h2 data-s="career"></h2><p class="sub" data-s="careerSub"></p>
 <div class="cta" id="cvs" style="margin:0 0 2.4rem"></div>
 <div class="tl" id="tl"></div>
+</div></section>
+<section id="ppp"><div class="wrap">
+<h2 data-s="ppp"></h2><p class="sub" data-s="pppSub"></p>
+<div class="card"><h3 id="pppTitle"></h3><div id="pppTxt"></div><div class="pins" id="pppPath"></div><div class="cta" id="pppLinks"></div></div>
+<iframe id="pppPdf" class="pdf" loading="lazy"></iframe>
 </div></section>
 <section id="mobility"><div class="wrap">
 <h2 data-s="mob"></h2><p class="sub" data-s="mobSub"></p>
@@ -187,18 +194,18 @@ cv: { fr: "CV_FR.pdf", en: "CV_EN.pdf" },
 // CHANGÉ : "Élève ingénieur" comme sur le CV + 4e phrase d'objectif
 roles: {
 
-fr: ["Élève ingénieur", "Sciences du numérique, ENSEEIHT", "Parcours Réseaux", "Recherche d’un stage en réseaux"],
+fr: ["Élève ingénieur", "Sciences du numérique, ENSEEIHT", "Parcours Réseaux", "Futur ingénieur cybersécurité", "Recherche d’un stage en réseaux et cybersécurité"],
 
-en: ["Engineering student", "Digital Sciences, ENSEEIHT", "Networks track", "Looking for a networks internship"]
+en: ["Engineering student", "Digital Sciences, ENSEEIHT", "Networks track", "Future cybersecurity engineer", "Looking for a networks and cybersecurity internship"]
 
 },
 
 // CHANGÉ : l'accroche dit ce que tu fais et ce que tu cherches
 tagline: {
 
-fr: "Élève ingénieur en sciences du numérique à l’ENSEEIHT (Toulouse INP), en deuxième année du parcours Réseaux. Je conçois, sécurise et automatise des infrastructures réseau virtualisées, et je recherche un stage en ingénierie réseaux et infrastructure.",
+fr: "Élève ingénieur en sciences du numérique à l’ENSEEIHT (Toulouse INP), en deuxième année du parcours Réseaux. Je conçois, sécurise et automatise des infrastructures réseau virtualisées, avec un objectif : devenir ingénieur cybersécurité. Je recherche un stage en réseaux et cybersécurité.",
 
-en: "Engineering student in digital sciences at ENSEEIHT (Toulouse INP), second year of the Networks track. I design, secure and automate virtualised network infrastructures, and I am looking for an internship in network and infrastructure engineering."
+en: "Engineering student in digital sciences at ENSEEIHT (Toulouse INP), second year of the Networks track. I design, secure and automate virtualised network infrastructures, with one goal: becoming a cybersecurity engineer. I am looking for an internship in networks and cybersecurity."
 
 },
 
@@ -279,7 +286,7 @@ career: [ // du plus récent au plus ancien
 
 { role: { fr: "ENSEEIHT, 2e année, parcours Réseaux", en: "ENSEEIHT, 2nd year, Networks track" }, org: "ENSEEIHT, Toulouse INP", place: "Toulouse", date: "2026 – en cours",
 
-desc: { fr: "Deuxième année du cycle ingénieur en sciences du numérique, avec spécialisation en réseaux. Je réalise avec Yassine Samari une infrastructure réseau virtualisée multi-sites.", en: "Second year of the digital sciences engineering programme, specialising in networks. With Yassine Samari, I am building a virtualised multi-site network infrastructure." } },
+desc: { fr: "Deuxième année du cycle ingénieur en sciences du numérique, avec spécialisation en réseaux. Je réalise avec Yassine Samari une infrastructure réseau virtualisée multi-sites, sécurisée par un VPN et un pare-feu. Je vise ensuite le parcours TLS-SEC (Toulouse Sécurité) en 3e année, pour me spécialiser en cybersécurité.", en: "Second year of the digital sciences engineering programme, specialising in networks. With Yassine Samari, I am building a virtualised multi-site network infrastructure, secured by a VPN and a firewall. I then aim to join the TLS-SEC track (Toulouse Security) in my 3rd year, to specialise in cybersecurity." } },
 
 // CHANGÉ : le nom de l'entreprise était resté "[Nom de l'entreprise]"
 { role: { fr: "Stage ouvrier : saisie et traitement de données techniques", en: "Worker internship: technical data entry and processing" }, org: "KHOUTRAD SARL", place: "Maroc", date: "2026",
@@ -294,7 +301,7 @@ desc: { fr: "Première année du cycle ingénieur en sciences du numérique.", e
 
 { role: { fr: "Classe préparatoire MP*, 2e année", en: "Preparatory class MP*, 2nd year" }, org: "Classes préparatoires scientifiques", place: "Maroc", date: "2024 – 2025",
 
-desc: { fr: "Deuxième année de classe préparatoire scientifique, filière MP* (mathématiques et physique).", en: "Second year of scientific preparatory classes, MP* track (mathematics and physics)." } },
+desc: { fr: "Deuxième année de classe préparatoire scientifique, filière MP* (mathématiques et physique). Mon TIPE portait sur le codage RSA (chiffrement et déchiffrement) : la cybersécurité était déjà mon objectif.", en: "Second year of scientific preparatory classes, MP* track (mathematics and physics). My TIPE research project was about RSA (encryption and decryption): cybersecurity was already my goal." } },
 
 { role: { fr: "Classe préparatoire MPSI, 1re année", en: "Preparatory class MPSI, 1st year" }, org: "Classes préparatoires scientifiques", place: "Maroc", date: "2023 – 2024",
 
@@ -351,6 +358,25 @@ text: { fr: "ENSEEIHT, début de 1re année (2025). J’ai participé à cet ate
 
 ],
 
+// Onglet PPP : projet professionnel et PDF des slides (place le PDF à côté de index.html)
+ppp: {
+
+pdf: "PPP_Achraf_Talhaoui.pdf",
+
+title: { fr: "Objectif : ingénieur cybersécurité", en: "Goal: cybersecurity engineer" },
+
+text: {
+
+fr: ["Je veux défendre les réseaux et les infrastructures des entreprises contre les cyberattaques. La cybersécurité était déjà mon objectif en classe préparatoire : j’y ai consacré mon TIPE, sur le codage RSA.", "À l’ENSEEIHT, je relie cette théorie à la pratique avec un réseau d’entreprise à deux sites, protégé par un tunnel chiffré WireGuard et un pare-feu en refus par défaut. J’ai aussi échangé avec un diplômé de l’école, passé par le parcours Réseaux puis TLS-SEC, qui travaille aujourd’hui en cybersécurité. Cet échange a confirmé mon choix.", "Ma prochaine étape : un stage en réseaux et cybersécurité, puis TLS-SEC en 3e année, pour apprendre à détecter une attaque et à y répondre."],
+
+en: ["I want to defend company networks and infrastructures against cyberattacks. Cybersecurity was already my goal in preparatory classes: my TIPE research project was about RSA encryption.", "At ENSEEIHT, I connect this theory to practice with a two-site enterprise network, protected by an encrypted WireGuard tunnel and a default-deny firewall. I also talked with a graduate of the school who followed the Networks track, then TLS-SEC, and now works in cybersecurity. This conversation confirmed my choice.", "My next step: an internship in networks and cybersecurity, then TLS-SEC in my 3rd year, to learn how to detect an attack and respond to it."]
+
+},
+
+path: [{ fr: "TIPE RSA", en: "RSA project" }, { fr: "Parcours Réseaux", en: "Networks track" }, { fr: "Stage réseaux et cybersécurité", en: "Networks and cybersecurity internship" }, { fr: "TLS-SEC", en: "TLS-SEC" }, { fr: "Ingénieur cybersécurité", en: "Cybersecurity engineer" }]
+
+},
+
 // CHANGÉ : on garde tes durées, on ajoute ce que chaque activité t'apporte
 activities: [
 
@@ -365,20 +391,20 @@ activities: [
 };
 /* ===================== FIN DE LA ZONE À MODIFIER ===================== */
 const UI = {
-fr: { hello:"Portfolio de", nav:["Accueil","Ingénierie","Parcours","Mobilité","Engagement","Activités","Contact"],
+fr: { hello:"Portfolio de", nav:["Accueil","Ingénierie","Parcours","PPP","Mobilité","Engagement","Activités","Contact"],
 eng:"Ingénierie", engSub:"Compétences techniques et projets réalisés. Cliquez sur un projet pour en voir le détail.", radar:"Profil de compétences", projects:"Projets", all:"Tous",
-career:"Parcours", careerSub:"Formation, stage et documents. Cliquez sur une étape pour la déplier.", mob:"Mobilité internationale", mobSub:"Langues parlées et pays visités.",
+career:"Parcours", careerSub:"Formation, stage et documents. Cliquez sur une étape pour la déplier.", ppp:"Projet professionnel (PPP)", pppSub:"Mon projet en cybersécurité et la présentation de mon Projet Professionnel Personnel.", pdfOpen:"Ouvrir la présentation (PDF)", pdfDl:"Télécharger", pdfT:"Présentation PPP d’Achraf Talhaoui", mob:"Mobilité internationale", mobSub:"Langues parlées et pays visités.",
 eng2:"Engagement", eng2Sub:"Vie associative et citoyenne.", act:"Activités", actSub:"Centres d’intérêt en dehors des études.",
 contact:"Contact", contactSub:"Un stage, un projet, une question : n’hésitez pas à me contacter.", send:"Envoyer par e-mail", fName:"Nom", fMail:"Adresse e-mail", fMsg:"Message",
 cv:"Télécharger mon CV", seeProj:"Voir mes projets", close:"Fermer", dark:"Mode sombre", light:"Mode clair", rights:"Tous droits réservés." },
-en: { hello:"Portfolio of", nav:["Home","Engineering","Career","Mobility","Engagement","Activities","Contact"],
+en: { hello:"Portfolio of", nav:["Home","Engineering","Career","PPP","Mobility","Engagement","Activities","Contact"],
 eng:"Engineering", engSub:"Technical skills and completed projects. Click a project for details.", radar:"Skills profile", projects:"Projects", all:"All",
-career:"Career", careerSub:"Education, internship and documents. Click a step to expand it.", mob:"International mobility", mobSub:"Languages spoken and countries visited.",
+career:"Career", careerSub:"Education, internship and documents. Click a step to expand it.", ppp:"Career project (PPP)", pppSub:"My cybersecurity project and the slides of my career project presentation (in French).", pdfOpen:"Open the slides (PDF)", pdfDl:"Download", pdfT:"Achraf Talhaoui’s career project slides", mob:"International mobility", mobSub:"Languages spoken and countries visited.",
 eng2:"Engagement", eng2Sub:"Community and civic involvement.", act:"Activities", actSub:"Interests outside of my studies.",
 contact:"Contact", contactSub:"An internship, a project, a question: feel free to get in touch.", send:"Send by e-mail", fName:"Name", fMail:"E-mail address", fMsg:"Message",
 cv:"Download my CV", seeProj:"See my projects", close:"Close", dark:"Dark mode", light:"Light mode", rights:"All rights reserved." }
 };
-const IDS = ["hero","engineering","career","mobility","engagement","activities","contact"];
+const IDS = ["hero","engineering","career","ppp","mobility","engagement","activities","contact"];
 const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
 const store = { get:k=>{try{return localStorage.getItem(k)}catch(e){return null}}, set:(k,v)=>{try{localStorage.setItem(k,v)}catch(e){}} };
 let lang = store.get("lang") || ((navigator.language||"fr").slice(0,2) === "en" ? "en" : "fr");
@@ -411,6 +437,9 @@ $("#filters").hidden = tags.length <= 2; $("#projects").classList.toggle("solo",
 drawProjects();
 $("#tl").innerHTML = P.career.map(c=>`<div class="ev" tabindex="0" role="button"><small>${esc(c.date)} · ${esc(c.org)}, ${esc(c.place)}</small><h4>${esc(L(c.role))}</h4><p>${esc(L(c.desc))}</p></div>`).join("");
 $("#langs").innerHTML = P.languages.map(([n,lv,p])=>`<div class="card"><div class="lv"><span>${esc(L(n))}</span><b>${esc(L(lv))}</b></div><div class="trk"><i data-w="${p}"></i></div></div>`).join("");
+$("#pppTitle").textContent = L(P.ppp.title); $("#pppTxt").innerHTML = L(P.ppp.text).map(x=>`<p>${esc(x)}</p>`).join(""); $("#pppPath").innerHTML = P.ppp.path.map(d=>`<span class="pin">${esc(L(d))}</span>`).join("");
+$("#pppLinks").innerHTML = `<a class="btn" href="${esc(P.ppp.pdf)}" target="_blank" rel="noopener">${u.pdfOpen}</a><a class="btn alt" href="${esc(P.ppp.pdf)}" download>${u.pdfDl}</a>`;
+$("#pppPdf").title = u.pdfT; if (!$("#pppPdf").getAttribute("src")) $("#pppPdf").src = P.ppp.pdf;
 $("#mobTxt").textContent = L(P.mobility); $("#pins").innerHTML = P.destinations.map(d=>`<span class="pin">${esc(L(d))}</span>`).join("");
 $("#eng").innerHTML = P.engagement.map(e=>`<div class="card act">${e.img?`<div class="aimg"><img src="${esc(e.img)}" alt="${esc(L(e.title))}"></div>`:""}<div class="pb"><h4>${esc(L(e.title))}</h4><p style="margin-bottom:0">${esc(L(e.text))}</p></div></div>`).join("");
 $("#acts").innerHTML = P.activities.map(a=>`<div class="card act"><div class="aimg">${a.img?`<img src="${esc(a.img)}" alt="${esc(L(a.title))}" onerror="this.parentNode.textContent='${esc(ini(L(a.title)))}'">`:esc(ini(L(a.title)))}</div><div class="pb"><h4>${esc(L(a.title))}</h4><p style="margin-bottom:0">${esc(L(a.text))}</p></div></div>`).join("");
